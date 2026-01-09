@@ -1,0 +1,25 @@
+# Environment files
+.env
+
+# Embeddings cache
+embeddings_cache/
+
+# Go build artifacts
+bin/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
